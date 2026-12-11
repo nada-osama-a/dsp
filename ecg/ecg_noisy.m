@@ -68,7 +68,7 @@ i1 = min(i0 + round(seg_len*fs) - 1, length(ecg_full));
 ecg = ecg_full(i0:i1);
 
 %% Save
-save(fullfile(data_dir, 'ecg_raw.mat'), 'ecg', 'fs');
+save(fullfile(data_dir, 'ecg_noisy.mat'), 'ecg', 'fs');
 
 fprintf('ECG noisy saved successfully!\n');
 fprintf('Sampling frequency: %g Hz\n', fs);
